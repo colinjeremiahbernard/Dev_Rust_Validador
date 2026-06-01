@@ -1,0 +1,9 @@
+[package]
+name = "usar_validador"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+validador = { path = "../validador" } #busca diretorio
+#validador = { path = "../validador" }
+#validador = { path = "../validador" }
